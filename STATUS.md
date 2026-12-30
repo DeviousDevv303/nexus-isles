@@ -1,13 +1,13 @@
 ## Nexus Isles — world status
 
-- World tick: **906**
-- Journal: **14496** entries, hash chain verified, replay matches every committed state hash
+- World tick: **916**
+- Journal: **14655** entries, hash chain verified, replay matches every committed state hash
 - Source: complete file, no torn tail.
-- Head: `97313462daa8fc66dfc24043b4fcf1456f411919a96655428d59e691c65076d1`
+- Head: `45707bde553210f9d7d6b41c8aba01d1b0e4707ea4776b3049f567dd525a06d4`
 
 | Resident | State | Region | Satiety | Inventory | Backend |
 |---|---|---|---|---|---|
-| cristian | ALIVE | el-paso-downtown | 10/10 | 2645 | `owner-orders@v1` |
+| cristian | ALIVE | el-paso-downtown | 10/10 | 2675 | `owner-orders@v1` |
 | hauler | DEAD (tick 8) | zaragoza | 0/10 | 0 | `scripted-policy:survival@v1` |
 | nexus | DEAD (tick 8) | centro | 0/10 | 0 | `nexus:run25-local@ckpt-c41852fb` |
-| scout | ALIVE | industrial-east | 8/10 | 300 | `scripted-policy:survival@v1` |
+| scout | ALIVE | industrial-east | 4/10 | 310 | `scripted-policy:survival@v1` |
